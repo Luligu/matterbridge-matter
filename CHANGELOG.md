@@ -49,6 +49,8 @@ If you like this project and find it useful, please consider giving it a star on
 - [agents]: Add `.agents/skills/chip-tool/scripts/preflight.mjs`.
 - [workflows]: Add `.github/workflows/badges.yml`.
 - [scripts]: Add `scripts/badges.mjs` v.1.0.1.
+- [codex]: Update `.codex/config.toml` to v.1.0.9.
+- [styleguide]: Update `STYLEGUIDE.md` to v.1.2.0.
 
 <a href="https://www.buymeacoffee.com/luligugithub"><img src="https://matterbridge.io/assets/bmc-button.svg" alt="Buy me a coffee" width="80"></a>
 
