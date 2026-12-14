@@ -32,7 +32,7 @@ If you like this project and find it useful, please consider giving it a star on
 
 ---
 
-## [0.0.7] - Dev branch
+## [0.0.7] - 2026-12-14
 
 ### Changed
 
