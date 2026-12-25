@@ -34,6 +34,26 @@ If you like this project and find it useful, please consider giving it a star on
 
 ## [0.0.8] - Dev branch
 
+### Changed
+
+- [package]: Bump `oxfmt` to v.0.84.0.
+- [package]: Bump `oxlint` to v.1.99.0.
+- [package]: Bump `oxlint-tsgolint` to v.7.1.2000.
+- [package]: Bump `typescript` to v.7.1.2.
+- [agents]: Update `.agents/README.md` to v.1.0.9.
+- [agents]: Update `.agents/rules/testing.instructions.md`, `.claude/rules/testing/testing.instructions.md` and `.github/instructions/testing/testing.instructions.md` to v.1.0.9.
+- [agents]: Update `.claude/settings.json` to v.1.0.13.
+- [codex]: Update `.codex/config.toml` to v.1.0.10.
+- [config]: Update `.github/agents/matterbridge-no-delegate.agent.md` to v.1.0.1.
+- [config]: Update `.github/agents/matterbridge-orchestrator.agent.md` to v.1.0.2.
+- [agents]: Remove `.github/copilot-instructions.md`.
+- [vscode]: Update `.vscode/extensions.json` to v.1.0.6.
+- [vscode]: Update `.vscode/settings.json` to v.1.0.23.
+- [agents]: Remove `CLAUDE.md`.
+- [agents]: Remove `GEMINI.md`.
+- [config]: Update `SHARED-AGENTS.md` to v.1.0.3.
+- [scripts]: Update `scripts/badges.mjs` to v.1.0.2.
+
 <a href="https://www.buymeacoffee.com/luligugithub"><img src="https://matterbridge.io/assets/bmc-button.svg" alt="Buy me a coffee" width="80"></a>
 
 ## [0.0.7] - 2026-12-14
